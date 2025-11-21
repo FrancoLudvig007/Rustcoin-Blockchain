@@ -1,0 +1,9 @@
+[package]
+name = "rustcoin"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+iced = { version = "0.12", features = ["tokio"] }
+sha2 = "0.10"
+serde = { version = "1.0", features = ["derive"] }
